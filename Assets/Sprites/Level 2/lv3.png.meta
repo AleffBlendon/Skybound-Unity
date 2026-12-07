@@ -1,0 +1,2639 @@
+fileFormatVersion: 2
+guid: 04b36ac102768c744a638652c8b3a89b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8725075761516251011
+    second: lv3_0
+  - first:
+      213: 7477803547012216437
+    second: lv3_1
+  - first:
+      213: 6316429929957926869
+    second: lv3_2
+  - first:
+      213: -8962813353653902499
+    second: lv3_3
+  - first:
+      213: 2112045087454880238
+    second: lv3_4
+  - first:
+      213: 6566625703883256897
+    second: lv3_5
+  - first:
+      213: -5438456918688373124
+    second: lv3_6
+  - first:
+      213: 3261275939562097892
+    second: lv3_7
+  - first:
+      213: 4028538500123577948
+    second: lv3_8
+  - first:
+      213: 178912500833491850
+    second: lv3_9
+  - first:
+      213: -7427030660172742434
+    second: lv3_10
+  - first:
+      213: -5794462320358469468
+    second: lv3_11
+  - first:
+      213: 8643814035761046469
+    second: lv3_12
+  - first:
+      213: 4300735120731674065
+    second: lv3_13
+  - first:
+      213: 3694205654476226357
+    second: lv3_14
+  - first:
+      213: -5913568489370559621
+    second: lv3_15
+  - first:
+      213: -8949383746677733309
+    second: lv3_16
+  - first:
+      213: 1702868647525809481
+    second: lv3_17
+  - first:
+      213: -4259459851805907422
+    second: lv3_18
+  - first:
+      213: -4359911482733788295
+    second: lv3_19
+  - first:
+      213: 6028845214179942817
+    second: lv3_20
+  - first:
+      213: -5468216974603941717
+    second: lv3_21
+  - first:
+      213: 5526835318122526639
+    second: lv3_22
+  - first:
+      213: 3725994552163039217
+    second: lv3_23
+  - first:
+      213: 67023165646310340
+    second: lv3_24
+  - first:
+      213: 4401018750952385345
+    second: lv3_25
+  - first:
+      213: -6294340869430107976
+    second: lv3_26
+  - first:
+      213: 2821579917283365346
+    second: lv3_27
+  - first:
+      213: -2068370946272192799
+    second: lv3_28
+  - first:
+      213: 6824186913856782900
+    second: lv3_29
+  - first:
+      213: 2973570212943546670
+    second: lv3_30
+  - first:
+      213: -7791944425948991008
+    second: lv3_31
+  - first:
+      213: 4380970229659037445
+    second: lv3_32
+  - first:
+      213: -1839380195696826158
+    second: lv3_33
+  - first:
+      213: 8424823293105097717
+    second: lv3_34
+  - first:
+      213: 8680925435373230173
+    second: lv3_35
+  - first:
+      213: 4787915733794433528
+    second: lv3_36
+  - first:
+      213: -1851781034727142953
+    second: lv3_37
+  - first:
+      213: 5339024016859055305
+    second: lv3_38
+  - first:
+      213: 7800560051726459631
+    second: lv3_39
+  - first:
+      213: 3293172424875990608
+    second: lv3_40
+  - first:
+      213: -227382046337225914
+    second: lv3_41
+  - first:
+      213: 1608001218631090112
+    second: lv3_42
+  - first:
+      213: -7803766194788847887
+    second: lv3_43
+  - first:
+      213: -3217799480117018025
+    second: lv3_44
+  - first:
+      213: 4354158647102325958
+    second: lv3_45
+  - first:
+      213: -8791093568783880838
+    second: lv3_46
+  - first:
+      213: -6082953958622880572
+    second: lv3_47
+  - first:
+      213: -9186877399048631859
+    second: lv3_48
+  - first:
+      213: -499773948117357201
+    second: lv3_49
+  - first:
+      213: 6762707853009370009
+    second: lv3_50
+  - first:
+      213: 4019060619860535454
+    second: lv3_51
+  - first:
+      213: -2109005751692866976
+    second: lv3_52
+  - first:
+      213: 6553527578508199136
+    second: lv3_53
+  - first:
+      213: -963272453982166433
+    second: lv3_54
+  - first:
+      213: -3046169936869727540
+    second: lv3_55
+  - first:
+      213: 928420148397581132
+    second: lv3_56
+  - first:
+      213: -1126018910743112710
+    second: lv3_57
+  - first:
+      213: 293861521639683723
+    second: lv3_58
+  - first:
+      213: 5225443975846115900
+    second: lv3_59
+  - first:
+      213: -8599850605910972683
+    second: lv3_60
+  - first:
+      213: 5276447470217822178
+    second: lv3_61
+  - first:
+      213: -4303405723455352873
+    second: lv3_62
+  - first:
+      213: 3460686605677370826
+    second: lv3_63
+  - first:
+      213: -2700741009600194202
+    second: lv3_64
+  - first:
+      213: -6695263407210517442
+    second: lv3_65
+  - first:
+      213: 6113052794110061428
+    second: lv3_66
+  - first:
+      213: 5597953936653240676
+    second: lv3_67
+  - first:
+      213: 3357648189510896729
+    second: lv3_68
+  - first:
+      213: -3087716296043967359
+    second: lv3_69
+  - first:
+      213: 1643400031743812373
+    second: lv3_70
+  - first:
+      213: -4336109351426824023
+    second: lv3_71
+  - first:
+      213: 992014706484597100
+    second: lv3_72
+  - first:
+      213: -2284882136972944849
+    second: lv3_73
+  - first:
+      213: -2830315418107972305
+    second: lv3_74
+  - first:
+      213: 6499321858342690351
+    second: lv3_75
+  - first:
+      213: 8873626174130778594
+    second: lv3_76
+  - first:
+      213: 1227008102148360678
+    second: lv3_77
+  - first:
+      213: 1822231504220816108
+    second: lv3_78
+  - first:
+      213: -6979191852118917841
+    second: lv3_79
+  - first:
+      213: 7981661748721750033
+    second: lv3_80
+  - first:
+      213: 1617173778316280750
+    second: lv3_81
+  - first:
+      213: -8310898561156478513
+    second: lv3_82
+  - first:
+      213: -2817326401261080610
+    second: lv3_83
+  - first:
+      213: 2068438401088528748
+    second: lv3_84
+  - first:
+      213: -6396918644728250988
+    second: lv3_85
+  - first:
+      213: 7406601514612772877
+    second: lv3_86
+  - first:
+      213: 2335384449409987677
+    second: lv3_87
+  - first:
+      213: -4929884228411091174
+    second: lv3_88
+  - first:
+      213: 7660400821430540546
+    second: lv3_89
+  - first:
+      213: 8075108382320059746
+    second: lv3_90
+  - first:
+      213: -1212299439756950268
+    second: lv3_91
+  - first:
+      213: -4356735779836533798
+    second: lv3_92
+  - first:
+      213: 4782077650697883387
+    second: lv3_93
+  - first:
+      213: -8237777276857584983
+    second: lv3_94
+  - first:
+      213: -2013319132451743613
+    second: lv3_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lv3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 693
+        width: 481
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3870c8b7d22b51970800000000000000
+      internalID: 8725075761516251011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1005
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576b1d7f4be76c760800000000000000
+      internalID: 7477803547012216437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_2
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1011
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7a9cf2e8778a750800000000000000
+      internalID: 6316429929957926869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 709
+        width: 619
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53e45bedb0bd9380800000000000000
+      internalID: -8962813353653902499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_4
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 284
+        width: 209
+        height: 734
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee16b5321dd7f4d10800000000000000
+      internalID: 2112045087454880238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_5
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1012
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14439e44947512b50800000000000000
+      internalID: 6566625703883256897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_6
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 969
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7660532f38b684b0800000000000000
+      internalID: -5438456918688373124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 956
+        width: 59
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec80242031624d20800000000000000
+      internalID: 3261275939562097892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_8
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 991
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ec9d7fb6e38e730800000000000000
+      internalID: 4028538500123577948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_9
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 967
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b9e0ab8ff9b7200800000000000000
+      internalID: 178912500833491850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_10
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 977
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed00874f6f2ede890800000000000000
+      internalID: -7427030660172742434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_11
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 965
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0d5a2583fe59fa0800000000000000
+      internalID: -5794462320358469468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_12
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 971
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3a212911ff4f770800000000000000
+      internalID: 8643814035761046469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_13
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 973
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d512485ec74fab30800000000000000
+      internalID: 4300735120731674065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 957
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f7b425874744330800000000000000
+      internalID: 3694205654476226357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 854
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bdf145ac8ceeda0800000000000000
+      internalID: -5913568489370559621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_16
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 705
+        width: 262
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3488e94f5e66dc380800000000000000
+      internalID: -8949383746677733309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_17
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 869
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dfce2430ec1a710800000000000000
+      internalID: 1702868647525809481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_18
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 763
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226221615db53e4c0800000000000000
+      internalID: -4259459851805907422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_19
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 685
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97381833b9b7e73c0800000000000000
+      internalID: -4359911482733788295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_20
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 719
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a16205b7c2caa350800000000000000
+      internalID: 6028845214179942817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_21
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 719
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba888f922adfc14b0800000000000000
+      internalID: -5468216974603941717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 721
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7b6cc707343bc40800000000000000
+      internalID: 5526835318122526639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_23
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 693
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7f7b4dd4465b330800000000000000
+      internalID: 3725994552163039217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_24
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 662
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb021cc63d1ee000800000000000000
+      internalID: 67023165646310340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_25
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 701
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ba9548c3f831d30800000000000000
+      internalID: 4401018750952385345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_26
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 669
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0256ef35206a8a0800000000000000
+      internalID: -6294340869430107976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_27
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 497
+        width: 289
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e11d034cf3482720800000000000000
+      internalID: 2821579917283365346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_28
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 663
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e615b3459bab43e0800000000000000
+      internalID: -2068370946272192799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_29
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 655
+        width: 39
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4328d4197d164be50800000000000000
+      internalID: 6824186913856782900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_30
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 691
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29ce21aa5e344920800000000000000
+      internalID: 2973570212943546670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_31
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 514
+        width: 351
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1b9bdf3d37dd390800000000000000
+      internalID: -7791944425948991008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 695
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f636666355ccc30800000000000000
+      internalID: 4380970229659037445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_33
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 699
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d82a9c15753976e0800000000000000
+      internalID: -1839380195696826158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_34
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 487
+        width: 413
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb47f0062cfae470800000000000000
+      internalID: 8424823293105097717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 247
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d581311a0b7d87870800000000000000
+      internalID: 8680925435373230173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_36
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 630
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9225f0ef7127240800000000000000
+      internalID: 4787915733794433528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_37
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 656
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d98847c5f62d46e0800000000000000
+      internalID: -1851781034727142953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_38
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 657
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4c9245e06081a40800000000000000
+      internalID: 5339024016859055305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_39
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 670
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe22244b908214c60800000000000000
+      internalID: 7800560051726459631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_40
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 595
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e58d85fd2b3bd20800000000000000
+      internalID: 3293172424875990608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_41
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 629
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ba4cbcb3d28dcf0800000000000000
+      internalID: -227382046337225914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_42
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 569
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfb6eab694c05610800000000000000
+      internalID: 1608001218631090112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_43
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 590
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fea861fdf373b390800000000000000
+      internalID: -7803766194788847887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_44
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 540
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7524035eb641853d0800000000000000
+      internalID: -3217799480117018025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_45
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 571
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4ca3068341d6c30800000000000000
+      internalID: 4354158647102325958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_46
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 557
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d6a65f9f2cff580800000000000000
+      internalID: -8791093568783880838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_47
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 543
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc1a3f7a91059ba0800000000000000
+      internalID: -6082953958622880572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_48
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 541
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc944a20ea7a18080800000000000000
+      internalID: -9186877399048631859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 478
+        width: 10
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d687afd327019f0800000000000000
+      internalID: -499773948117357201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_50
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 510
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b3e5246f6f9dd50800000000000000
+      internalID: 6762707853009370009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_51
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 499
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e986c81075296c730800000000000000
+      internalID: 4019060619860535454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_52
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 513
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a471d517e4bb2e0800000000000000
+      internalID: -2109005751692866976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_53
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 245
+        width: 367
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e405be4c9ec2fa50800000000000000
+      internalID: 6553527578508199136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_54
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 476
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5269768ec4c1a2f0800000000000000
+      internalID: -963272453982166433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_55
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 507
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2e76be494d9b5d0800000000000000
+      internalID: -3046169936869727540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_56
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 517
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43ad8bb43962ec00800000000000000
+      internalID: 928420148397581132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_57
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 510
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3d8ce34c39f50f0800000000000000
+      internalID: -1126018910743112710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_58
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 263
+        width: 287
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b863d7a3f71041400800000000000000
+      internalID: 293861521639683723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_59
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 511
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a33064c91848840800000000000000
+      internalID: 5225443975846115900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_60
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 520
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6af39107137a880800000000000000
+      internalID: -8599850605910972683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286
+        width: 277
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef7752b405b93940800000000000000
+      internalID: 5276447470217822178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_62
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 473
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df8f018b4b3744c0800000000000000
+      internalID: -4303405723455352873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_63
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 483
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd1a52e124d60030800000000000000
+      internalID: 3460686605677370826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_64
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 482
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66953746c5a058ad0800000000000000
+      internalID: -2700741009600194202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_65
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 487
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cab877765a513a0800000000000000
+      internalID: -6695263407210517442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_66
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 501
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ba32eb02de5d450800000000000000
+      internalID: 6113052794110061428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_67
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 497
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4694737327defad40800000000000000
+      internalID: 5597953936653240676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_68
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 451
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cc7802d33c89e20800000000000000
+      internalID: 3357648189510896729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_69
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 796
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c4d1f536a3625d0800000000000000
+      internalID: -3087716296043967359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_70
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 300
+        width: 230
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513a4fb2f978ec610800000000000000
+      internalID: 1643400031743812373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_71
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 486
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a864f0c48b03d3c0800000000000000
+      internalID: -4336109351426824023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 414
+        width: 6
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c615aff9e1854cd00800000000000000
+      internalID: 992014706484597100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_73
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 321
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a97106dc77a40e0800000000000000
+      internalID: -2284882136972944849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 263
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25fc557f13b8b8d0800000000000000
+      internalID: -2830315418107972305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_75
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 255
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e92779bca323a50800000000000000
+      internalID: 6499321858342690351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_76
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 287
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e17caaadf3752b70800000000000000
+      internalID: 8873626174130778594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_77
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 268
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e944113e55370110800000000000000
+      internalID: 1227008102148360678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_78
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 267
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce28b9306edd94910800000000000000
+      internalID: 1822231504220816108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_79
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 269
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2db623ecfde42f90800000000000000
+      internalID: -6979191852118917841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_80
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 261
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11012e1621f84ce60800000000000000
+      internalID: 7981661748721750033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_81
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 267
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea34e94bbfa517610800000000000000
+      internalID: 1617173778316280750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_82
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 273
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc986f9aac1c9ac80800000000000000
+      internalID: -8310898561156478513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_83
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 235
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfe08c9098d6e8d0800000000000000
+      internalID: -2817326401261080610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_84
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 259
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61a8a844c194bc10800000000000000
+      internalID: 2068438401088528748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_85
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 236
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d36eb82649937a0800000000000000
+      internalID: -6396918644728250988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_86
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 225
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d005d5fe5d889c660800000000000000
+      internalID: 7406601514612772877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_87
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 215
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54bd0988c3f86020800000000000000
+      internalID: 2335384449409987677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_88
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 239
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1791c5f968859bb0800000000000000
+      internalID: -4929884228411091174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_89
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 31
+        width: 104
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2095a76e5f53f4a60800000000000000
+      internalID: 7660400821430540546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_90
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 205
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26567fa3a4c801070800000000000000
+      internalID: 8075108382320059746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 137
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405c1e3251c0d2fe0800000000000000
+      internalID: -1212299439756950268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 6
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3eb9624e3c983c0800000000000000
+      internalID: -4356735779836533798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_93
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 25
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe8e2a694a5d5240800000000000000
+      internalID: 4782077650697883387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_94
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 14
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a27e1a56398dad80800000000000000
+      internalID: -8237777276857584983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lv3_95
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 0
+        width: 52
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38857b28ae04f04e0800000000000000
+      internalID: -2013319132451743613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lv3_0: 8725075761516251011
+      lv3_1: 7477803547012216437
+      lv3_10: -7427030660172742434
+      lv3_11: -5794462320358469468
+      lv3_12: 8643814035761046469
+      lv3_13: 4300735120731674065
+      lv3_14: 3694205654476226357
+      lv3_15: -5913568489370559621
+      lv3_16: -8949383746677733309
+      lv3_17: 1702868647525809481
+      lv3_18: -4259459851805907422
+      lv3_19: -4359911482733788295
+      lv3_2: 6316429929957926869
+      lv3_20: 6028845214179942817
+      lv3_21: -5468216974603941717
+      lv3_22: 5526835318122526639
+      lv3_23: 3725994552163039217
+      lv3_24: 67023165646310340
+      lv3_25: 4401018750952385345
+      lv3_26: -6294340869430107976
+      lv3_27: 2821579917283365346
+      lv3_28: -2068370946272192799
+      lv3_29: 6824186913856782900
+      lv3_3: -8962813353653902499
+      lv3_30: 2973570212943546670
+      lv3_31: -7791944425948991008
+      lv3_32: 4380970229659037445
+      lv3_33: -1839380195696826158
+      lv3_34: 8424823293105097717
+      lv3_35: 8680925435373230173
+      lv3_36: 4787915733794433528
+      lv3_37: -1851781034727142953
+      lv3_38: 5339024016859055305
+      lv3_39: 7800560051726459631
+      lv3_4: 2112045087454880238
+      lv3_40: 3293172424875990608
+      lv3_41: -227382046337225914
+      lv3_42: 1608001218631090112
+      lv3_43: -7803766194788847887
+      lv3_44: -3217799480117018025
+      lv3_45: 4354158647102325958
+      lv3_46: -8791093568783880838
+      lv3_47: -6082953958622880572
+      lv3_48: -9186877399048631859
+      lv3_49: -499773948117357201
+      lv3_5: 6566625703883256897
+      lv3_50: 6762707853009370009
+      lv3_51: 4019060619860535454
+      lv3_52: -2109005751692866976
+      lv3_53: 6553527578508199136
+      lv3_54: -963272453982166433
+      lv3_55: -3046169936869727540
+      lv3_56: 928420148397581132
+      lv3_57: -1126018910743112710
+      lv3_58: 293861521639683723
+      lv3_59: 5225443975846115900
+      lv3_6: -5438456918688373124
+      lv3_60: -8599850605910972683
+      lv3_61: 5276447470217822178
+      lv3_62: -4303405723455352873
+      lv3_63: 3460686605677370826
+      lv3_64: -2700741009600194202
+      lv3_65: -6695263407210517442
+      lv3_66: 6113052794110061428
+      lv3_67: 5597953936653240676
+      lv3_68: 3357648189510896729
+      lv3_69: -3087716296043967359
+      lv3_7: 3261275939562097892
+      lv3_70: 1643400031743812373
+      lv3_71: -4336109351426824023
+      lv3_72: 992014706484597100
+      lv3_73: -2284882136972944849
+      lv3_74: -2830315418107972305
+      lv3_75: 6499321858342690351
+      lv3_76: 8873626174130778594
+      lv3_77: 1227008102148360678
+      lv3_78: 1822231504220816108
+      lv3_79: -6979191852118917841
+      lv3_8: 4028538500123577948
+      lv3_80: 7981661748721750033
+      lv3_81: 1617173778316280750
+      lv3_82: -8310898561156478513
+      lv3_83: -2817326401261080610
+      lv3_84: 2068438401088528748
+      lv3_85: -6396918644728250988
+      lv3_86: 7406601514612772877
+      lv3_87: 2335384449409987677
+      lv3_88: -4929884228411091174
+      lv3_89: 7660400821430540546
+      lv3_9: 178912500833491850
+      lv3_90: 8075108382320059746
+      lv3_91: -1212299439756950268
+      lv3_92: -4356735779836533798
+      lv3_93: 4782077650697883387
+      lv3_94: -8237777276857584983
+      lv3_95: -2013319132451743613
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
